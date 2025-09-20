@@ -23,8 +23,8 @@ public class Transactions {
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
 
-    @Column(name = "clerk_user_id", nullable = false)
-    private String clerkUserId;
+    @Column(name = "user_id", nullable = false)
+    private String userId;
 
     @Column(nullable = false, precision = 10, scale = 2)
     private BigDecimal amount;

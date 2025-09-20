@@ -39,12 +39,15 @@ public class TransactionService
         return transactionRepository.save(transaction);
     }
 
-    public void deleteTransactionById(Long id)
+    public String deleteTransactionById(Long id)
     {
         if(transactionRepository.existsById(id))
         {
             transactionRepository.deleteById(id);
+            return "Successfully Deleted Transaction with Id: "+id;
         }
+
+        return "Unable to Delete Transaction with Id: "+id;
     }
 
 
